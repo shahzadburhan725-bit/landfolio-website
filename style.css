@@ -1,0 +1,13 @@
+body{background-color:#28e473;
+    color:BLACK;
+    font-family:berlin sans fb;
+    font-size:40px;}
+    button{
+      font-size:50px;
+      background-color:green;
+      font-family:algerian;
+    }
+    #tx{
+      width:90%;
+      padding:30px;
+    }
